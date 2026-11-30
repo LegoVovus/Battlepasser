@@ -2,7 +2,7 @@
 ## Easy start
 - Set the config.py up
   - Provide the Rugplay domain
-  - Paste your Better Auth Session Token
+  - Paste your `Better Auth Session Token`
 - Open your favourite or needed module! All extra information you'll see there
 ## Modules
 In Battlepasser there are such modules as:
@@ -13,6 +13,8 @@ In Battlepasser there are such modules as:
 - Coin Creator — creating coins for you with 120sec delay
 - Hopium — bets on a hopium
 - Commenter — commenting under a coin
+- Transfer — transfers cash to a person
+  - In config you can set `PRESET_TRANSFER` to True so you can tranfer cash to 10 random accs.
 > On [catplay](catplay.org) there's a delay for creating coins (1 per 2min; 5 per hour; 10 per day).
 
 ## And that's not all! Battlepasser is getting updates very quickly!
