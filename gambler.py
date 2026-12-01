@@ -62,10 +62,16 @@ def slots():
     print(f"SLOTS | Started on {domen}: {data}")
 
 if type == "slots":
-    for counter in range(1, i + 1):
-        slots()
+        for counter in range(1, i + 1):
+            try:
+                slots()
+            except requests.RequestException as e:
+                print(f"Error! {e}")
 elif type == "coinflip":
     for counter in range(1, i + 1):
-        coinflip()
+        try:
+            coinflip()
+        except requests.RequestException as e:
+            print(f"Error! {e}")
 else:
     print("Error! Try again...")
