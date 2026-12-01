@@ -61,8 +61,11 @@ def slots():
     data = r.json()
     print(f"SLOTS | Started on {domen}: {data}")
 
-for counter in range(1, i + 1):
-    if type == "coinflip":
-        coinflip()
-    elif type == "slots":
+if type == "slots":
+    for counter in range(1, i + 1):
         slots()
+elif type == "coinflip":
+    for counter in range(1, i + 1):
+        coinflip()
+else:
+    print("Error! Try again...")
